@@ -92,7 +92,7 @@ header p{margin:0}
 <div class="info">
 <div class="namerow">
 <h1><a class="name" href="https://www.linkedin.com/in/zhemei-pan-b44749324" title="DeeDee Pan on LinkedIn">DeeDee Pan</a></h1>
-<a class="ico" href="DeeDeePanResume.pdf" target="_blank" rel="noopener" aria-label="Resume" data-tip="Resume"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></a>
+<a class="ico" href="DeeDeePan.ResumePDF.pdf" target="_blank" rel="noopener" aria-label="Resume" data-tip="Resume"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></a>
 <a class="ico" href="mailto:zhemeipan@gmail.com" aria-label="Email me" data-tip="Email me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
 </div>
 <div class="bio">
@@ -640,7 +640,7 @@ const galleryGroups=[
 
 const dots=b=>`<span class="dots"><span class="dot" style="background:${T[b[0]]}"></span><span class="dot" style="background:${T[b[1]]}"></span></span>`;
 const metaCards={
- open:`<div class="card dark"><p class="label">OPEN TO</p><p class="big">Product, UX/UI, creative and content design internships.</p><div style="display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:600"><a href="DeeDeePanResume.pdf" target="_blank" rel="noopener">Resume ↗</a><a href="mailto:zhemeipan@gmail.com">Email me ↗</a></div></div>`,
+ open:`<div class="card dark"><p class="label">OPEN TO</p><p class="big">Product, UX/UI, creative and content design internships.</p><div style="display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:600"><a href="DeeDeePan.ResumePDF.pdf" target="_blank" rel="noopener">Resume ↗</a><a href="mailto:zhemeipan@gmail.com">Email me ↗</a></div></div>`,
  exp:`<div class="card dark" id="experience"><p class="label">EXPERIENCE</p>${jobs.map(j=>`<div class="job"><b>${j[0]}</b><p>${j[1]}</p></div>`).join('')}</div>`,
  evo:`<div class="shot glassy studio-card" style="aspect-ratio:4/5"><div class="studio flat" data-gal>
   <div class="gal-track">${[['split-britches','Split Britches flyer'],['jazz-band','Jazz Band flyer'],['coffeehouse','Coffeehouse flyer'],['bronco-shuffle','Bronco Shuffle flyer']].map(([f,a],i)=>`<figure class="gal-fly${i?'':' on'}"><img src="images/gallery-${f}.webp" alt="${a}" draggable="false"></figure>`).join('')}</div>
